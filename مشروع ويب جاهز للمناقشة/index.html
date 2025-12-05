@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سوبر ماركت</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🛒 سوبر ماركت</h1>
+    <a href="cart.html" class="cart-link">عرض السلة</a>
+</header>
+
+<!-- صندوق البحث والتصنيف -->
+<section class="filter-search">
+    <input type="text" id="searchInput" placeholder="ابحث عن المنتج..." onkeyup="filterProducts()">
+    <select id="categorySelect" onchange="filterProducts()">
+        <option value="all">كل المنتجات</option>
+        <option value="fruit">فواكه</option>
+        <option value="vegetable">خضار</option>
+        <option value="drink">مشروبات</option>
+        <option value="sweet">حلويات</option>
+        <option value="dairy">ألبان</option>
+        <option value="bread">خبز</option>
+        <option value="canned">معلبات</option>
+    </select>
+</section>
+
+<section class="products">
+
+    <!-- ======== الفواكه ======== -->
+    <div class="product" data-category="fruit">
+        <img src="apples.jpg" alt="">
+        <h3>تفاح</h3>
+        <p>3$ للكيلو</p>
+        <button onclick="addToCart('تفاح', 3)">إضافة للسلة</button>
+    </div>
+    <div class="product" data-category="fruit">
+        <img src="banana.jpeg" alt="">
+        <h3>موز</h3>
+        <p>2$ للكيلو</p>
+        <button onclick="addToCart('موز', 2)">إضافة للسلة</button>
+    </div>
+    <div class="product" data-category="fruit">
+        <img src="oring.jpg" alt="">
+        <h3>برتقال</h3>
+        <p>4$ للكيلو</p>
+        <button onclick="addToCart('برتقال', 4)">إضافة للسلة</button>
+    </div>
+    <div class="product" data-category="fruit">
+        <img src="grapes.jpeg" alt="">
+        <h3>عنب</h3>
+        <p>6$ للكيلو</p>
+        <button onclick="addToCart('عنب', 6)">إضافة للسلة</button>
+    </div>
+    <div class="product" data-category="fruit">
+        <img src="strawberry.jpg" alt="">
+        <h3>فراولة</h3>
+        <p>5$ للكيلو</p>
+        <button onclick="addToCart('فراولة', 5)">إضافة للسلة</button>
+    </div>
+
+    <!-- ======== الخضار ======== -->
+    <div class="product" data-category="vegetable">
+        <img src="images (2).jpeg" alt="">
+        <h3>طماطم</h3>
+        <p>1.5$ للكيلو</p>
+        <button onclick="addToCart('طماطم', 1.5)">إضافة للسلة</button>
+    </div>
+    <div class="product" data-category="vegetable">
+        <img src="image_0.jpeg" alt="">
+        <h3>بطاطس</h3>
+        <p>1$ للكيلو</p>
+        <button onclick="addToCart('بطاطس', 1)">إضافة للسلة</button>
+    </div>
+    <div class="product" data-category="vegetable">
+        <img src="option.jpeg" alt="">
+        <h3>خيار</h3>
+        <p>1.2$ للكيلو</p>
+        <button onclick="addToCart('خيار', 1.2)">إضافة للسلة</button>
+    </div>
+    <div class="product" data-category="vegetable">
+        <img src="carrot.jpg" alt="">
+        <h3>جزر</h3>
+        <p>1$ للكيلو</p>
+        <button onclick="addToCart('جزر', 1)">إضافة للسلة</button>
+    </div>
+
+    <!-- ======== المشروبات ======== -->
+    <div class="product" data-category="drink">
+        <img src="pip.png" alt="">
+        <h3>بيبسي</h3>
+        <p>1$</p>
+        <button onclick="addToCart('بيبسي', 1)">إضافة للسلة</button>
+    </div>
+    <div class="product" data-category="drink">
+        <img src="water.png" alt="">
+        <h3>مياه</h3>
+        <p>0.5$</p>
+        <button onclick="addToCart('مياه', 0.5)">إضافة للسلة</button>
+    </div>
+    <div class="product" data-category="drink">
+        <img src="orange juice.jpeg" alt="">
+        <h3>عصير برتقال</h3>
+        <p>2$</p>
+        <button onclick="addToCart('عصير برتقال', 2)">إضافة للسلة</button>
+    </div>
+
+    <!-- ======== الحلويات ======== -->
+    <div class="product" data-category="sweet">
+        <img src="ppppp.jpeg" alt="">
+        <h3>شوكولاتة</h3>
+        <p>1.5$</p>
+        <button onclick="addToCart('شوكولاتة', 1.5)">إضافة للسلة</button>
+    </div>
+    <div class="product" data-category="sweet">
+        <img src="bascoeet.jpg" alt="">
+        <h3>بسكويت</h3>
+        <p>1$</p>
+        <button onclick="addToCart('بسكويت', 1)">إضافة للسلة</button>
+    </div>
+
+    <!-- ======== الألبان ======== -->
+    <div class="product" data-category="dairy">
+        <img src="milke.jpg" alt="">
+        <h3>حليب</h3>
+        <p>1.2$</p>
+        <button onclick="addToCart('حليب', 1.2)">إضافة للسلة</button>
+    </div>
+    <div class="product" data-category="dairy">
+        <img src="images (6).jpeg" alt="">
+        <h3>جبن</h3>
+        <p>3$</p>
+        <button onclick="addToCart('جبن', 3)">إضافة للسلة</button>
+    </div>
+
+    <!-- ======== الخبز ======== -->
+    <div class="product" data-category="bread">
+        <img src="boord.png" alt="">
+        <h3>خبز</h3>
+        <p>0.5$</p>
+        <button onclick="addToCart('خبز', 0.5)">إضافة للسلة</button>
+    </div>
+    <div class="product" data-category="bread">
+        <img src="images (9).jpeg" alt="">
+        <h3>كرواسان</h3>
+        <p>1$</p>
+        <button onclick="addToCart('كرواسان', 1)">إضافة للسلة</button>
+    </div>
+
+    <!-- ======== المعلبات ======== -->
+    <div class="product" data-category="canned">
+        <img src="images (8).jpeg" alt="">
+        <h3>ذرة معلبة</h3>
+        <p>1.5$</p>
+        <button onclick="addToCart('ذرة معلبة', 1.5)">إضافة للسلة</button>
+    </div>
+    <div class="product" data-category="canned">
+        <img src="images (7).jpeg" alt="">
+        <h3>فاصوليا معلبة</h3>
+        <p>1.2$</p>
+        <button onclick="addToCart('فاصوليا معلبة', 1.2)">إضافة للسلة</button>
+    </div>
+
+</section>
+
+<script src="main.js"></script>
+<script>
+function filterProducts() {
+    let input = document.getElementById('searchInput').value.toLowerCase();
+    let category = document.getElementById('categorySelect').value;
+    let products = document.querySelectorAll('.product');
+
+    products.forEach(p => {
+        let name = p.querySelector('h3').textContent.toLowerCase();
+        let cat = p.getAttribute('data-category');
+        if ((name.includes(input) || input === '') && (category === 'all' || category === cat)) {
+            p.style.display = 'block';
+        } else {
+            p.style.display = 'none';
+        }
+    });
+}
+</script>
+</body>
+</html>
